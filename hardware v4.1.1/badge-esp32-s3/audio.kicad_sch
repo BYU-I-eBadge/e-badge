@@ -1376,6 +1376,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC Part" "C25100"
+			(at 163.83 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "1df84bd8-40e0-44e3-adf7-fd4384d35bd7")
 		)
